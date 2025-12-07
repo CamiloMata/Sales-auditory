@@ -1,12 +1,12 @@
-📉 Auditoría de Rentabilidad y Fugas (Streamlit Dashboard)
+📉 **Auditoría de Rentabilidad y Fugas (Streamlit Dashboard)**
 Este proyecto es una herramienta de Análisis Forense de Ventas construida con Python y Streamlit. Su objetivo principal es auditar transacciones comerciales para identificar "ventas tóxicas" (donde el costo supera al ingreso), detectar fugas de dinero por descuentos excesivos y evaluar la rentabilidad real de la fuerza de ventas.
 
-👁️ Vista Previa
+👁️ **Vista Previa**
 
 ![demo del dashboard](auditview.gif)
 
 
-📋 Características Principales
+📋 **Características Principales**
 Detección de Pérdidas (Banderas Rojas): Identifica automáticamente transacciones con margen negativo.
 
 KPIs Financieros: Calcula en tiempo real la pérdida neta, transacciones tóxicas y costo hundido.
@@ -19,7 +19,7 @@ Asistente de Decisión: Módulo interactivo que sugiere causas raíz y solucione
 
 Filtrado Regional: Capacidad de auditar el negocio completo o regiones específicas.
 
-🛠️ Requisitos Previos
+🛠️ **Requisitos Previos**
 Para ejecutar este dashboard, necesitas tener instalado Python (versión 3.8 o superior) y las siguientes librerías:
 
 streamlit
@@ -34,7 +34,7 @@ Bash
 
 pip install streamlit pandas plotly
 
-📂 Estructura de Datos Requerida (sales_data.csv)
+📂 **Estructura de Datos Requerida (sales_data.csv)**
 El script espera encontrar un archivo llamado sales_data.csv en el mismo directorio. Este archivo debe contener las siguientes columnas para que los cálculos financieros funcionen correctamente:
 
 Nombre de Columna,Tipo de Dato,Descripción
@@ -50,7 +50,7 @@ Discount,Float,"Porcentaje de descuento aplicado (en decimal, ej. 0.15)."
 
 Nota: Si el archivo sales_data.csv no se encuentra, la aplicación mostrará un mensaje de error solicitándolo.
 
-🚀 Instalación y Ejecución
+🚀 **Instalación y Ejecución**
 Clona este repositorio o descarga el archivo sales.py.
 
 Asegúrate de tener tu archivo de datos sales_data.csv en la misma carpeta.
@@ -64,7 +64,7 @@ Bash
 streamlit run sales.py
 El dashboard se abrirá automáticamente en tu navegador predeterminado (usualmente en http://localhost:8501).
 
-🧠 Lógica de Negocio
+🧠 **Lógica de Negocio**
 El sistema realiza los siguientes cálculos automáticos al cargar los datos:
 
 Costo Real (COGS): Unit_Cost * Quantity_Sold
@@ -79,10 +79,11 @@ Leve: Margen negativo entre -10% y 0%.
 
 Rentable: Margen positivo.
 
-🎨 Personalización
+🎨 **Personalización**
 El script incluye una sección de CSS Personalizado al inicio (st.markdown) que define los estilos de las tarjetas de métricas (.metric-card), cajas de solución (.solution-box) y cajas de análisis (.analysis-box). Puedes editar estos colores hexadecimales directamente en el código para adaptarlos a tu imagen corporativa.
 
-📄 Licencia
+📄 **Licencia**
 Este proyecto es de uso libre para fines educativos y de auditoría interna.
+_Desarrollado con Streamlit y Plotly_
 
 Desarrollado con Streamlit y Plotly
